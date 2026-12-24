@@ -43,3 +43,44 @@ Sign in with:
 ```bash
 protonvpn signin
 ```
+
+## Connect, disconnect and connect again
+
+Connect to the fastest server available on your plan:
+
+```bash
+protonvpn connect
+```
+
+Or connect to a specific country, city or server:
+
+```bash
+protonvpn connect --country ES
+protonvpn connect --city Madrid
+protonvpn connect CH#242
+```
+
+Disconnect after use:
+
+```bash
+protonvpn disconnect
+```
+
+You stay signed in after disconnecting, so to connect again later just run:
+
+```bash
+protonvpn connect
+```
+
+If other people use the computer, sign out completely after disconnecting:
+
+```bash
+protonvpn signout
+```
+
+Then sign in again before connecting:
+
+```bash
+protonvpn signin
+protonvpn connect
+```
