@@ -82,3 +82,9 @@ Then sign in again before connecting:
 protonvpn signin
 protonvpn connect
 ```
+
+## Reminder
+
+Chrome or Chromium work best with Proton VPN, because the VPN works at system level, not inside the browser.
+
+Opera has its own built-in "VPN" (really a proxy). If both are on, traffic can go through Opera's proxy instead, which can slow it down or confuse which country you are in. Best: use Chromium (lighter, open source) or Chrome, and leave Opera's built-in VPN off if you use Opera with Proton VPN.
