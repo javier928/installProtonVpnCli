@@ -52,12 +52,10 @@ Connect to the fastest server available on your plan:
 protonvpn connect
 ```
 
-Or connect to a specific country, city or server:
+Or connect to a specific country (for example the USA, which has free Proton VPN servers):
 
 ```bash
-protonvpn connect --country ES
-protonvpn connect --city Madrid
-protonvpn connect CH#242
+protonvpn connect --country US
 ```
 
 Disconnect after use:
