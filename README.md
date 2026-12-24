@@ -1,1 +1,45 @@
+# installProtonVpnCli
+
 This .tar file contains scripts to install Proton VPN Cli in Debian based Linux and it also contains Python scripts to install the Opera browser and the Chrome browser in Linux.
+
+## Download and extract
+
+```bash
+wget https://raw.githubusercontent.com/javier928/installProtonVpnCli/main/installProtonVpnCli.tar
+tar -xf installProtonVpnCli.tar
+```
+
+## Install Proton VPN CLI
+
+Run as root on Debian-based Linux (Slax or Kali):
+
+```bash
+sudo python3 installProtonVpnCli.py
+```
+
+This downloads the official Proton VPN repository package
+(`protonvpn-stable-release_1.0.10_all.deb`), verifies its SHA-256 checksum,
+installs it with `dpkg`, runs `apt-get update`, and installs
+`proton-vpn-cli`.
+
+## Options
+
+```bash
+python3 installProtonVpnCli.py --help
+sudo python3 installProtonVpnCli.py --with-gui
+sudo python3 installProtonVpnCli.py --skip-checksum
+sudo python3 installProtonVpnCli.py --save-module /tmp/98-protonvpn.sb --copy-to-modules /slax/modules
+```
+
+- `--with-gui` installs `proton-vpn-gnome-desktop` (GUI + CLI) instead of only the CLI.
+- `--skip-checksum` skips SHA-256 verification of the repository package.
+- `--save-module PATH` saves Slax overlay changes as an `.sb` module.
+- `--copy-to-modules DIR` copies that `.sb` module into a Slax modules directory.
+
+## After installing
+
+Sign in with:
+
+```bash
+protonvpn signin
+```
